@@ -1,4 +1,3 @@
-````markdown
 # 🩺 SkinVision – AI-Powered Skin Cancer Detection Web Application
 
 An AI-powered web application for the **early detection of skin cancer** using advanced deep learning models. The system enables users to upload an image of a skin lesion and receive an instant prediction, making skin cancer screening more accessible and promoting early awareness.
@@ -271,5 +270,4 @@ If you found this project useful, consider giving it a **⭐ Star** on GitHub.
 
 Thank you for visiting the project!
 
-```
 ```
