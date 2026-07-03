@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+backend/uploads/
+frontend/node_modules/
+.ipynb_checkpoints/
+
+# Python virtual environments
+venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads
+backend/uploads/
+
+# React
+frontend/node_modules/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+*.keras
